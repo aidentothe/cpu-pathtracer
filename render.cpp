@@ -1,5 +1,5 @@
 /*
-Code by Daniel Qin, qindan@seas.upenn.edu
+Code by Aiden Huang, aidenhuang.pro@gmail.com
 
 
 Contains the main handles the overall render loop, along with the initialization of the scene. Most of the actual
